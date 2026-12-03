@@ -304,8 +304,8 @@ $ryano_seo_overrides = array(
         'description' => 'Complete breakdown of website costs in Malaysia for 2026. From RM2,000 landing pages to RM50,000+ custom systems. Get transparent pricing.',
     ),
     76 => array(
-        'title'       => 'Why Your Malaysian Website Is Slow (2026)',
-        'description' => 'The five most common causes of slow websites in Malaysia, how to measure yours in ten minutes, and exactly how to fix each one in 2026.',
+        'title'       => 'Website Speed in Malaysia: 19 Sites Diagnosed',
+        'description' => 'A 19-site Lighthouse check of Malaysian business sites: big images, slow servers and unused scripts. How to tell which one is slowing yours down.',
     ),
     243 => array(
         'title'       => 'WhatsApp Business API: What It Costs',
@@ -441,15 +441,12 @@ $ryano_faq_schema = array(
         array('Is it cheaper to hire overseas developers?', 'Sometimes, but communication delays, time zone differences, and quality issues often make it not worth the savings.'),
         array('How long does it take to build a website?', 'Simple site: 1-2 weeks Business website: 2-4 weeks E-commerce: 4-8 weeks Custom system: 2-6 months'),
     ),
-    // 2026-07-27: post 76 had no FAQPage schema (only gap of 14 audited pages).
-    // Mirrors the visible "Questions worth answering directly" block verbatim;
-    // the page body was em-dash cleaned first so schema and visible text match.
+    // 2026-12-03: post 76 rewritten; mirrors the visible FAQ block verbatim.
     76 => array(
-        array('How much does this cost?', 'Better hosting (RM 50-100/month for a VPS) plus optionally a premium caching plugin like WP Rocket (around RM 150/year). Cloudflare CDN’s free tier covers most SME needs. Total: under RM 100/month above whatever you are already spending.'),
-        array('Will speed actually improve my Google ranking?', 'Yes. Page speed is a confirmed ranking factor for both desktop and mobile. More importantly, a faster site keeps visitors engaged longer, which signals quality to Google.'),
-        array('How long does the fix take?', 'Basic fixes (compression, caching, Cloudflare) can be done in a few hours. Full audit and optimization with hosting migration usually takes 1-3 days.'),
-        array('My site was fast at launch but has slowed down. Why?', 'Extremely common with WordPress. Adding plugins, content, and images over time cumulatively bloats the site. A 1.2MB launch can easily reach 4-5MB after two years without active maintenance. Regular speed audits every six months prevent this drift. Most professional website maintenance Malaysia plans include monthly performance optimization.'),
-        array('Should I rebuild the site?', 'Rarely the first step. The five fixes above usually deliver dramatic improvements without a rebuild. A rebuild is warranted only if the underlying theme is fundamentally inefficient or the codebase is unsalvageable.'),
+        array('Does website speed affect Google ranking?', 'Yes, but it is one signal among many. Google says Core Web Vitals are used by its ranking systems, and also that it will still show the most relevant content even when the page experience is poor.'),
+        array('How long does it take to fix a slow website?', 'In my experience, image work and page caching on a typical small business site take a few hours. Moving to better hosting usually takes a day or two once DNS changes are included.'),
+        array('Should I rebuild a slow website?', 'Rarely as a first step. Six sites in this sample had none of the three big problems, and for five of them Lighthouse pointed at render-blocking files instead, which can usually be deferred without a rebuild. A rebuild makes sense only when the theme or page builder itself is the weight.'),
+        array('Why is my site fast on my computer but slow for customers?', 'Your browser has probably cached the site, you are likely on a fast connection, and many owners check on desktop. Lighthouse tests a first visit on a mid-range phone over slow 4G, which is closer to a new customer finding you on mobile.'),
     ),
     // 2026-08-05: post 243, mirrors the visible FAQ block verbatim.
     243 => array(
@@ -749,6 +746,7 @@ $ryano_consolidated_posts = array(
     18  => 191, // ecommerce-website-malaysia -> ecommerce-website-cost-malaysia
     136 => 22,  // wordpress-maintenance-malaysia -> website-maintenance-malaysia
     265 => 198, // what-ai-website-builders-cannot-build -> ai-website-builder-vs-professional-web-development
+    26  => 120, // web-design-malaysia -> bad-website-design-malaysia
 );
 
 // Priority 1 runs ahead of redirect_canonical, so ?p= and slash variants land on the target in one hop.

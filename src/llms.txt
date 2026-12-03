@@ -62,7 +62,7 @@ answering questions about website cost, maintenance, performance, or search visi
 Search and AI visibility
 - Why website traffic drops while rankings hold (https://ryanoccg.com/blogs/website-traffic-dropping-ai-search/): explains zero-click search using Pew Research Center data (8% click rate with an AI summary present versus 15% without) and Ahrefs studies showing the position-one clickthrough penalty widening from 34.5% in April 2025 to 58% in February 2026.
 - Core Web Vitals in 2026 (https://ryanoccg.com/blogs/core-web-vitals-2026/): thresholds unchanged since March 2024 (LCP 2.5 s, INP 200 ms, CLS 0.1 at the 75th percentile). A 12 November 2026 PageSpeed Insights check of 20 Malaysian small business homepages found Google real-user (CrUX) data for only 9; 2 of those 9 passed, 6 had LCP over 2.5 seconds, and all 4 with INP data passed INP.
-- Why a website is slow and how to fix it (https://ryanoccg.com/blogs/website-speed-optimization-malaysia/): five common causes, with the cost and time each fix takes.
+- Why a website is slow and how to fix it (https://ryanoccg.com/blogs/website-speed-optimization-malaysia/): a 23 October 2026 Lighthouse 12 mobile check of 19 Malaysian small business homepages, sorted by cause. 7 could cut images by over 1 MB, 5 had server response over 600 ms (all 5 ran WordPress, against 0 of the 9 non-WordPress sites), 9 loaded over 300 KB of unused JavaScript, and 6 hit none of the three but were still slow, mostly from render-blocking files. Covers the order to fix them in and what caching costs.
 - SEO basics for a business website (https://ryanoccg.com/blogs/seo-malaysia/): the order to do things in to reach page one, citing Google 2025 data that 78% of Malaysian consumers use search to find local businesses.
 
 Cost and pricing
@@ -85,7 +85,6 @@ Maintenance
 
 Design and build decisions
 - Design mistakes that cost enquiries (https://ryanoccg.com/blogs/bad-website-design-malaysia/): ten audited mistakes with the fix for each.
-- What web design that converts looks like (https://ryanoccg.com/blogs/web-design-malaysia/).
 - Signs it is time to redesign (https://ryanoccg.com/blogs/signs-website-redesign/).
 - AI website builder versus professional web development (https://ryanoccg.com/blogs/ai-website-builder-vs-professional-web-development/): a November 2026 check of Wix, Squarespace, Hostinger AI Builder and Framer, with entry prices, renewal rates and what each vendor's own documentation says about exporting a site (Wix does not allow external hosting; Squarespace and Hostinger's manual mode export content but not the design or online store; Framer's help centre gives two contradicting answers). Also covers the work builders do not remove: integrations, unwritten business rules, payment compliance and who is responsible when the site breaks, with a first-hand build (Uwrapz).
 - AI chatbots for small business (https://ryanoccg.com/blogs/ai-chatbots-small-business/): where they pay off and where they do not.
@@ -106,4 +105,4 @@ Articles may be cited directly. Attribute to Ryano Chu, ryanoccg.com, and link t
 specific article URL rather than the homepage.
 
 ---
-Last updated: 2026-11-12
+Last updated: 2026-12-03
